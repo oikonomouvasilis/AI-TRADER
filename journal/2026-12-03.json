@@ -1,0 +1,82 @@
+{
+  "day": "2026-12-03",
+  "equity": 99961.65,
+  "candidates": [
+    {
+      "symbol": "QBTS",
+      "price": 10.79,
+      "momentum_pct": 60.33,
+      "avg_dollar_vol": 7263782,
+      "max_day_jump_pct": 15.15,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "RGTI",
+      "price": 11.96,
+      "momentum_pct": 57.26,
+      "avg_dollar_vol": 8745411,
+      "max_day_jump_pct": 15.72,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "IONQ",
+      "price": 34.17,
+      "momentum_pct": 52.51,
+      "avg_dollar_vol": 18771312,
+      "max_day_jump_pct": 18.69,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "SOXL",
+      "price": 47.43,
+      "momentum_pct": 45.51,
+      "avg_dollar_vol": 187331427,
+      "max_day_jump_pct": 15.44,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "MUU",
+      "price": 14.94,
+      "momentum_pct": 44.63,
+      "avg_dollar_vol": 6029424,
+      "max_day_jump_pct": 14.73,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "IREN",
+      "price": 16.8,
+      "momentum_pct": 29.83,
+      "avg_dollar_vol": 34448454,
+      "max_day_jump_pct": 9.32,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "BMNR",
+      "price": 13.71,
+      "momentum_pct": 4.02,
+      "avg_dollar_vol": 21938595,
+      "max_day_jump_pct": 5.81,
+      "sector": "Unknown",
+      "headlines": []
+    }
+  ],
+  "decisions": [],
+  "rejected": [],
+  "orders": [],
+  "stops": [
+    {
+      "symbol": "DV",
+      "qty": 3,
+      "stop_price": 12.86,
+      "status": "error",
+      "error": "{\"code\":40010001,\"message\":\"asset DV is not active\"}"
+    }
+  ],
+  "written_at": "2026-12-03T16:02:31.667097+00:00"
+}
