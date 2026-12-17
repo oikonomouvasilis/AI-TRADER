@@ -1,0 +1,37 @@
+{
+  "day": "2026-12-17",
+  "equity": 99961.65,
+  "candidates": [
+    {
+      "symbol": "CIFR",
+      "price": 7.37,
+      "momentum_pct": 12.01,
+      "avg_dollar_vol": 21483861,
+      "max_day_jump_pct": 15.12,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "NOK",
+      "price": 8.11,
+      "momentum_pct": 3.38,
+      "avg_dollar_vol": 24186015,
+      "max_day_jump_pct": 5.4,
+      "sector": "Unknown",
+      "headlines": []
+    }
+  ],
+  "decisions": [],
+  "rejected": [],
+  "orders": [],
+  "stops": [
+    {
+      "symbol": "DV",
+      "qty": 3,
+      "stop_price": 12.86,
+      "status": "error",
+      "error": "{\"code\":40010001,\"message\":\"asset DV is not active\"}"
+    }
+  ],
+  "written_at": "2026-12-17T18:37:21.799098+00:00"
+}
