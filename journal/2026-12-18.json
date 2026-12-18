@@ -1,0 +1,55 @@
+{
+  "day": "2026-12-18",
+  "equity": 99961.65,
+  "candidates": [
+    {
+      "symbol": "TSLL",
+      "price": 9.78,
+      "momentum_pct": 23.48,
+      "avg_dollar_vol": 31057509,
+      "max_day_jump_pct": 7.65,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "BB",
+      "price": 12.58,
+      "momentum_pct": 17.3,
+      "avg_dollar_vol": 11353700,
+      "max_day_jump_pct": 7.71,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "MUU",
+      "price": 15.13,
+      "momentum_pct": 10.68,
+      "avg_dollar_vol": 7687850,
+      "max_day_jump_pct": 15.79,
+      "sector": "Unknown",
+      "headlines": []
+    },
+    {
+      "symbol": "NOK",
+      "price": 8.29,
+      "momentum_pct": 3.63,
+      "avg_dollar_vol": 27965568,
+      "max_day_jump_pct": 6.05,
+      "sector": "Unknown",
+      "headlines": []
+    }
+  ],
+  "decisions": [],
+  "rejected": [],
+  "orders": [],
+  "stops": [
+    {
+      "symbol": "DV",
+      "qty": 3,
+      "stop_price": 12.86,
+      "status": "error",
+      "error": "{\"code\":40010001,\"message\":\"asset DV is not active\"}"
+    }
+  ],
+  "written_at": "2026-12-18T18:21:08.215944+00:00"
+}

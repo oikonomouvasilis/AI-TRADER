@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:37:22.240631+00:00",
+  "updated_at": "2026-12-18T18:21:08.675719+00:00",
   "fills": [
     {
       "t": "2026-06-08T18:25:43.162492+00:00",
@@ -1312,7 +1312,7 @@
       "exit_price": 10.31,
       "pl": -0.02,
       "pl_pct": -0.19,
-      "sector": "Technology"
+      "sector": "Unknown"
     },
     {
       "symbol": "BB",
@@ -1323,7 +1323,7 @@
       "exit_price": 12.34,
       "pl": 4.28,
       "pl_pct": 9.49,
-      "sector": "Technology"
+      "sector": "Unknown"
     },
     {
       "symbol": "CMCSA",
