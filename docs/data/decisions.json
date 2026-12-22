@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-18T18:21:08.840809+00:00",
+  "updated_at": "2026-12-22T20:00:18.005394+00:00",
   "days": [
+    {
+      "day": "2026-12-22",
+      "equity": 99961.59,
+      "note": null,
+      "candidates": [
+        {
+          "symbol": "OPEN",
+          "price": 1.1,
+          "momentum_pct": 19.12,
+          "avg_dollar_vol": 1233020,
+          "max_day_jump_pct": 15.92,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "PLUG",
+          "price": 1.12,
+          "momentum_pct": 8.17,
+          "avg_dollar_vol": 1948796,
+          "max_day_jump_pct": 7.53,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "IREN",
+          "price": 12.28,
+          "momentum_pct": 6.46,
+          "avg_dollar_vol": 39052879,
+          "max_day_jump_pct": 7.71,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "BBD",
+          "price": 2.46,
+          "momentum_pct": 5.79,
+          "avg_dollar_vol": 6894174,
+          "max_day_jump_pct": 3.56,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "USAR",
+          "price": 5.61,
+          "momentum_pct": 3.89,
+          "avg_dollar_vol": 7764352,
+          "max_day_jump_pct": 11.49,
+          "sector": "Unknown",
+          "headlines": []
+        }
+      ],
+      "decisions": [],
+      "rejected": [],
+      "orders": []
+    },
     {
       "day": "2026-12-18",
       "equity": 99961.65,

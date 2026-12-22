@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:21:08.675719+00:00",
+  "updated_at": "2026-12-22T20:00:17.742691+00:00",
   "fills": [
     {
       "t": "2026-06-08T18:25:43.162492+00:00",
@@ -1920,16 +1920,5 @@
       "sector": "Unknown"
     }
   ],
-  "open": [
-    {
-      "symbol": "DV",
-      "qty": 3.0,
-      "entry_price": 13.27,
-      "current_price": 13.62,
-      "market_value": 40.86,
-      "unrealized_pl": 1.05,
-      "unrealized_plpc": 2.64,
-      "sector": "Media"
-    }
-  ]
+  "open": []
 }
