@@ -1,6 +1,79 @@
 {
-  "updated_at": "2026-12-22T20:00:18.005394+00:00",
+  "updated_at": "2026-12-23T19:41:28.580120+00:00",
   "days": [
+    {
+      "day": "2026-12-23",
+      "equity": 99961.59,
+      "note": null,
+      "candidates": [
+        {
+          "symbol": "MP",
+          "price": 45.31,
+          "momentum_pct": 33.4,
+          "avg_dollar_vol": 26884904,
+          "max_day_jump_pct": 13.92,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "NUAI",
+          "price": 5.57,
+          "momentum_pct": 28.23,
+          "avg_dollar_vol": 2877152,
+          "max_day_jump_pct": 8.99,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "UUUU",
+          "price": 6.93,
+          "momentum_pct": 27.04,
+          "avg_dollar_vol": 6393270,
+          "max_day_jump_pct": 13.79,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "IREN",
+          "price": 12.48,
+          "momentum_pct": 8.24,
+          "avg_dollar_vol": 37817082,
+          "max_day_jump_pct": 7.71,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "SOFI",
+          "price": 13.25,
+          "momentum_pct": 6.51,
+          "avg_dollar_vol": 23710581,
+          "max_day_jump_pct": 5.3,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "PLUG",
+          "price": 1.09,
+          "momentum_pct": 5.29,
+          "avg_dollar_vol": 1937775,
+          "max_day_jump_pct": 7.53,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "STLA",
+          "price": 3.16,
+          "momentum_pct": 3.27,
+          "avg_dollar_vol": 6773711,
+          "max_day_jump_pct": 7.64,
+          "sector": "Unknown",
+          "headlines": []
+        }
+      ],
+      "decisions": [],
+      "rejected": [],
+      "orders": []
+    },
     {
       "day": "2026-12-22",
       "equity": 99961.59,
