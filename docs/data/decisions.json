@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-23T19:41:28.580120+00:00",
+  "updated_at": "2026-12-29T20:56:54.578504+00:00",
   "days": [
+    {
+      "day": "2026-12-29",
+      "equity": 99961.59,
+      "note": null,
+      "candidates": [
+        {
+          "symbol": "CRML",
+          "price": 4.21,
+          "momentum_pct": 78.94,
+          "avg_dollar_vol": 4400845,
+          "max_day_jump_pct": 19.97,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "USAR",
+          "price": 7.29,
+          "momentum_pct": 40.64,
+          "avg_dollar_vol": 14340230,
+          "max_day_jump_pct": 13.3,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "SOXS",
+          "price": 38.28,
+          "momentum_pct": 15.44,
+          "avg_dollar_vol": 29010138,
+          "max_day_jump_pct": 13.87,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "IREN",
+          "price": 14.19,
+          "momentum_pct": 5.07,
+          "avg_dollar_vol": 31179948,
+          "max_day_jump_pct": 8.62,
+          "sector": "Unknown",
+          "headlines": []
+        }
+      ],
+      "decisions": [],
+      "rejected": [],
+      "orders": []
+    },
     {
       "day": "2026-12-23",
       "equity": 99961.59,
