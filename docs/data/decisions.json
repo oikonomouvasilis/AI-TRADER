@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-29T20:56:54.578504+00:00",
+  "updated_at": "2026-12-31T20:40:36.510838+00:00",
   "days": [
+    {
+      "day": "2026-12-31",
+      "equity": 99961.59,
+      "note": null,
+      "candidates": [
+        {
+          "symbol": "CRML",
+          "price": 3.79,
+          "momentum_pct": 50.8,
+          "avg_dollar_vol": 4752972,
+          "max_day_jump_pct": 19.22,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "USAR",
+          "price": 6.46,
+          "momentum_pct": 16.28,
+          "avg_dollar_vol": 14078267,
+          "max_day_jump_pct": 13.3,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "SOXS",
+          "price": 42.12,
+          "momentum_pct": 11.55,
+          "avg_dollar_vol": 31505690,
+          "max_day_jump_pct": 5.35,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "MSTX",
+          "price": 2.41,
+          "momentum_pct": 8.07,
+          "avg_dollar_vol": 2677212,
+          "max_day_jump_pct": 14.41,
+          "sector": "Unknown",
+          "headlines": []
+        },
+        {
+          "symbol": "IBIT",
+          "price": 27.85,
+          "momentum_pct": 4.66,
+          "avg_dollar_vol": 76038620,
+          "max_day_jump_pct": 5.25,
+          "sector": "Unknown",
+          "headlines": []
+        }
+      ],
+      "decisions": [],
+      "rejected": [],
+      "orders": []
+    },
     {
       "day": "2026-12-29",
       "equity": 99961.59,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:56:54.572542+00:00",
+  "updated_at": "2026-12-31T20:40:36.506046+00:00",
   "account": {
     "equity": 99961.59,
     "cash": 99961.59,
@@ -8,12 +8,6 @@
     "last_equity": 99961.59
   },
   "curve": [
-    {
-      "t": "2026-12-01",
-      "equity": 99961.65,
-      "pl": 0.0,
-      "pl_pct": 0.0
-    },
     {
       "t": "2026-12-02",
       "equity": 99920.79,
@@ -127,15 +121,27 @@
       "equity": 99961.59,
       "pl": 0.0,
       "pl_pct": 0.0
+    },
+    {
+      "t": "2026-12-30",
+      "equity": 99961.59,
+      "pl": 0.0,
+      "pl_pct": 0.0
+    },
+    {
+      "t": "2026-12-31",
+      "equity": 99961.59,
+      "pl": 0.0,
+      "pl_pct": 0.0
     }
   ],
-  "base_value": 99961.65,
+  "base_value": 99920.79,
   "positions": [],
   "sector_allocation": [],
   "kpis": {
     "equity": 99961.59,
     "total_pl": -38.32,
-    "total_pl_pct": -0.0,
+    "total_pl_pct": 0.04,
     "realized_pl": -38.32,
     "unrealized_pl": 0,
     "open_positions": 0,
